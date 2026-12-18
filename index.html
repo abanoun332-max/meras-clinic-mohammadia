@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عيادات مراس – فرع المحمدية | جراحك ومكانتك في الرياض</title>
+  <meta name="description" content="عيادات مراس فرع المحمدية بالرياض: ليزر، جلدية، عناية بالبشرة، وتجميل بأيدي نخبة من الأطباء. احجزي موعدك الآن." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --emerald-900: #06332b;
+      --emerald-800: #0a453a;
+      --emerald-700: #0d574a;
+      --emerald-600: #116a5a;
+      --emerald-500: #17826d;
+      --emerald-100: #d7ece7;
+      --emerald-50: #eef7f5;
+      --gold-600: #b8912f;
+      --gold-500: #cfa64a;
+      --gold-400: #dfc07c;
+      --gold-100: #f6ecd5;
+      --white: #ffffff;
+      --gray-50: #f8f9f9;
+      --gray-100: #f1f3f3;
+      --gray-200: #e3e7e7;
+      --gray-500: #7a8483;
+      --gray-700: #4a5554;
+      --gray-900: #1d2625;
+      --radius: 18px;
+      --radius-lg: 28px;
+      --shadow-sm: 0 2px 10px rgba(6, 51, 43, 0.06);
+      --shadow-md: 0 12px 32px rgba(6, 51, 43, 0.10);
+      --shadow-lg: 0 24px 60px rgba(6, 51, 43, 0.16);
+      --font-main: 'IBM Plex Sans Arabic', 'Cairo', sans-serif;
+      --font-head: 'Cairo', 'IBM Plex Sans Arabic', sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-main);
+      background: var(--white);
+      color: var(--gray-900);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      width: min(1140px, 100% - 40px);
+      margin-inline: auto;
+    }
+
+    section { padding: 72px 0; }
+
+    /* ===== Buttons ===== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: var(--font-main);
+      font-size: 1rem;
+      font-weight: 600;
+      padding: 14px 28px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease;
+    }
+    .btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--emerald-700), var(--emerald-600));
+      color: var(--white);
+      box-shadow: 0 8px 24px rgba(13, 87, 74, 0.35);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(13, 87, 74, 0.45); }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-500), var(--gold-600));
+      color: var(--white);
+      box-shadow: 0 8px 24px rgba(184, 145, 47, 0.35);
+    }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(184, 145, 47, 0.45); }
+    .btn-outline {
+      background: transparent;
+      color: var(--emerald-800);
+      border: 1.5px solid var(--emerald-600);
+    }
+    .btn-outline:hover { background: var(--emerald-50); transform: translateY(-2px); }
+    .btn-white-outline {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(6px);
+    }
+    .btn-white-outline:hover { background: rgba(255, 255, 255, 0.18); transform: translateY(-2px); }
+
+    /* ===== Header ===== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--gray-200);
+      transition: box-shadow 0.3s ease;
+    }
+    .site-header.scrolled { box-shadow: var(--shadow-md); }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+    }
+    .logo {
+      font-family: var(--font-head);
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--emerald-800);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo-mark {
+      width: 38px; height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--emerald-700), var(--emerald-500));
+      color: var(--gold-400);
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+      font-weight: 800;
+    }
+    .logo .branch { color: var(--gold-600); font-weight: 600; font-size: 0.95rem; }
+    .nav-links { display: none; align-items: center; gap: 28px; }
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--gray-700);
+      transition: color 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--emerald-700); }
+    .header-cta { padding: 10px 22px; font-size: 0.92rem; }
+
+    /* ===== Hero ===== */
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      padding: 60px 0 90px;
+      color: var(--white);
+      background: var(--emerald-900);
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('https://images.pexels.com/photos/10521230/pexels-photo-10521230.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+      opacity: 0.28;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to left, rgba(6, 51, 43, 0.55) 10%, rgba(6, 51, 43, 0.9) 60%, rgba(6, 51, 43, 0.97));
+    }
+    .hero-inner { position: relative; z-index: 2; max-width: 640px; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(223, 192, 124, 0.4);
+      color: var(--gold-400);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 8px 18px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+      backdrop-filter: blur(6px);
+    }
+    .hero h1 {
+      font-family: var(--font-head);
+      font-size: clamp(1.9rem, 6vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.35;
+      margin-bottom: 20px;
+    }
+    .hero h1 .gold {
+      background: linear-gradient(120deg, var(--gold-400), var(--gold-500));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      font-size: clamp(1rem, 2.5vw, 1.15rem);
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+    .hero-note {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 28px;
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+    .hero-note svg { width: 18px; height: 18px; color: var(--gold-400); flex-shrink: 0; }
+
+    /* ===== Trust strip ===== */
+    .trust {
+      background: var(--gray-50);
+      padding: 56px 0 64px;
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px;
+    }
+    .trust-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius);
+      padding: 28px 18px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .trust-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .trust-card .num {
+      font-family: var(--font-head);
+      font-size: clamp(1.7rem, 4vw, 2.3rem);
+      font-weight: 800;
+      color: var(--emerald-700);
+      line-height: 1.2;
+    }
+    .trust-card .num span { color: var(--gold-600); }
+    .trust-card .label { font-size: 0.92rem; font-weight: 500; color: var(--gray-700); margin-top: 6px; }
+
+    /* ===== Section headings ===== */
+    .section-head { text-align: center; max-width: 620px; margin: 0 auto 48px; }
+    .section-head .eyebrow {
+      display: inline-block;
+      color: var(--gold-600);
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+    .section-head h2 {
+      font-family: var(--font-head);
+      font-size: clamp(1.5rem, 4.5vw, 2.2rem);
+      font-weight: 800;
+      color: var(--emerald-900);
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+    .section-head p { color: var(--gray-500); font-size: 1rem; font-weight: 300; }
+
+    /* ===== Services ===== */
+    .services { padding-top: 80px; }
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      padding: 32px 26px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+    .service-card::after {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 100%; height: 4px;
+      background: linear-gradient(to left, var(--emerald-600), var(--gold-500));
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: var(--emerald-100); }
+    .service-card:hover::after { opacity: 1; }
+    .service-icon {
+      width: 60px; height: 60px;
+      border-radius: 16px;
+      background: var(--emerald-50);
+      color: var(--emerald-700);
+      display: grid;
+      place-items: center;
+      margin-bottom: 20px;
+    }
+    .service-icon svg { width: 28px; height: 28px; }
+    .service-card h3 {
+      font-family: var(--font-head);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--emerald-900);
+      margin-bottom: 10px;
+    }
+    .service-card p { font-size: 0.95rem; color: var(--gray-500); font-weight: 300; margin-bottom: 18px; }
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--emerald-700);
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: gap 0.25s ease;
+    }
+    .service-link:hover { gap: 11px; }
+    .service-link svg { width: 16px; height: 16px; }
+
+    /* ===== Location ===== */
+    .location { background: var(--emerald-900); color: var(--white); position: relative; overflow: hidden; }
+    .location::before {
+      content: '';
+      position: absolute;
+      top: -120px; left: -120px;
+      width: 380px; height: 380px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(207, 166, 74, 0.14), transparent 70%);
+    }
+    .location .section-head h2, .location .section-head p { color: var(--white); }
+    .location .section-head p { color: rgba(255, 255, 255, 0.7); }
+    .location-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+    .location-info {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-lg);
+      padding: 34px 28px;
+      backdrop-filter: blur(8px);
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .info-row { display: flex; gap: 16px; align-items: flex-start; }
+    .info-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: rgba(207, 166, 74, 0.15);
+      color: var(--gold-400);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .info-icon svg { width: 22px; height: 22px; }
+    .info-row h4 { font-family: var(--font-head); font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
+    .info-row p, .info-row a { font-size: 0.95rem; font-weight: 300; color: rgba(255, 255, 255, 0.8); line-height: 1.7; }
+    .info-row a:hover { color: var(--gold-400); }
+    .location-actions { display: flex; flex-direction: column; gap: 12px; margin-top: auto; }
+    .location-actions .btn { width: 100%; }
+    .location-map { border-radius: var(--radius-lg); overflow: hidden; min-height: 320px; border: 1px solid rgba(255, 255, 255, 0.12); }
+    .location-map img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* ===== Footer ===== */
+    .site-footer {
+      background: var(--emerald-900);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 0 0 32px;
+      color: rgba(255, 255, 255, 0.65);
+      text-align: center;
+    }
+    .footer-top {
+      padding: 40px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .footer-logo {
+      font-family: var(--font-head);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--white);
+    }
+    .footer-logo span { color: var(--gold-400); }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .footer-links a { font-size: 0.9rem; font-weight: 400; transition: color 0.2s ease; }
+    .footer-links a:hover { color: var(--gold-400); }
+    .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 24px; font-size: 0.83rem; font-weight: 300; }
+    .footer-bottom a { color: var(--gold-400); }
+
+    /* ===== Floating WhatsApp ===== */
+    .float-whatsapp {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 200;
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      background: #22c15e;
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 28px rgba(34, 193, 94, 0.45);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      animation: pulse 2.4s infinite;
+    }
+    .float-whatsapp:hover { transform: scale(1.08); }
+    .float-whatsapp svg { width: 30px; height: 30px; }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(34, 193, 94, 0.45); }
+      70% { box-shadow: 0 0 0 18px rgba(34, 193, 94, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 193, 94, 0); }
+    }
+
+    /* ===== Reveal animation ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ===== Responsive ===== */
+    @media (min-width: 640px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .location-actions { flex-direction: row; }
+      .location-actions .btn { width: auto; flex: 1; }
+    }
+    @media (min-width: 900px) {
+      .nav-links { display: flex; }
+      .services-grid { grid-template-columns: repeat(4, 1fr); }
+      .location-grid { grid-template-columns: 1fr 1.1fr; }
+      section { padding: 100px 0; }
+      .services { padding-top: 100px; }
+    }
+
+    /* RTL adjustments for icons with direction */
+    .flip { transform: scaleX(-1); }
+  </style>
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="عيادات مراس فرع المحمدية">
+        <span class="logo-mark">م</span>
+        <span>مراس <span class="branch">| فرع المحمدية</span></span>
+      </a>
+      <nav class="nav-links" aria-label="القائمة الرئيسية">
+        <a href="#services">خدماتنا</a>
+        <a href="#location">موقعنا</a>
+        <a href="tel:920012415">920012415</a>
+      </nav>
+      <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="btn btn-gold header-cta">احجزي موعدك</a>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-bg" role="presentation"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <span class="hero-badge">عيادات مراس – فرع المحمدية، الرياض</span>
+      <h1>جمالك يليق بثقتك…<br />وإشراقة تبدأ من <span class="gold">عناية تستحقها</span></h1>
+      <p>في عيادات مراس فرع المحمدية، نجمع لكِ أحدث تقنيات الليزر، والطب الجلدي، وعلاجات البشرة والتجميل، بأيدي نخبة من الأطباء المتخصصين — لأن بشرتك تستحق عناية آمنة ونتائج تفرحك.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="btn btn-gold">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          احجزي موعدك واتساب
+        </a>
+        <a href="tel:920012415" class="btn btn-white-outline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          اتصل بنا: 920012415
+        </a>
+      </div>
+      <div class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+        إشراف طبي متخصص وأحدث الأجهزة، لراحتك وثقتك
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Trust & Stats ===== -->
+  <section class="trust" aria-label="أرقام وإنجازات مجموعة مراس">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-card reveal">
+          <div class="num" data-count="64">+<span>0</span></div>
+          <div class="label">طبيب متخصص</div>
+        </div>
+        <div class="trust-card reveal">
+          <div class="num" data-count="13">+<span>0</span></div>
+          <div class="label">مركز طبي مجهز</div>
+        </div>
+        <div class="trust-card reveal">
+          <div class="num" data-count="397">+<span>0</span></div>
+          <div class="label">ألف عميل سعيد</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">خدماتنا</span>
+        <h2>كل ما تحتاجينه لعناية متكاملة… تحت سقف واحد</h2>
+        <p>من الليزر والعناية بالبشرة، إلى التجميل الطبي وطب الأسنان — نخبارك بخدمات مصممة لتناسبك.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+          </div>
+          <h3>إزالة الشعر بالليزر</h3>
+          <p>تقنيات الليزر وأحدث أجهزة IPL لبشرة ناعمة ومشرقة، مع أقل ألم وأفضل النتائج.</p>
+          <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="service-link">استفسر عن الخدمة <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>الجلدية والعناية بالبشرة</h3>
+          <p>تشخيص دقيق وعلاجات فعّالة لبشرتك من نخبة أطباء الجلدية، مع أحدث بروتوكولات العناية.</p>
+          <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="service-link">استفسر عن الخدمة <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v14a4 4 0 0 0 8 0V3"/><path d="M12 3v14"/><path d="M8 3h8"/></svg>
+          </div>
+          <h3>علاجات الجسم والتجميل الطبي</h3>
+          <p>نحت وتنسيق القوام، وعلاجات طبية متقدمة تمنحك ثقة وإشراقة في كل مناسبة.</p>
+          <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="service-link">استفسر عن الخدمة <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5c-1.5-1.5-3.5-2-5-1.5-2.5.8-3 3.5-2.5 6.5.6 3.5 2 8.5 4.5 8.5 1.5 0 2-1.5 3-3.5.7-1.4 1.8-1.4 2.5 0 1 2 1.5 3.5 3 3.5 2.5 0 3.9-5 4.5-8.5.5-3 0-5.7-2.5-6.5-1.5-.5-3.5 0-5 1.5a2.2 2.2 0 0 1-2.5 0z"/></svg>
+          </div>
+          <h3>طب الأسنان التجميلي وجراحة التجميل</h3>
+          <p>ابتسامة متلألئة ونتائج طبيعية بيد خبراء تجميل الأسنان والجراحة التجميلية.</p>
+          <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="service-link">استفسر عن الخدمة <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Location & Booking ===== -->
+  <section class="location" id="location">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" style="color: var(--gold-400);">موقعنا وحجزك</span>
+        <h2>على بعد دقائق منك… في قلب المحمدية</h2>
+        <p>يزورنا من يستحق الأفضل، ونحن بانتظارك في أحدث فروعنا بالرياض.</p>
+      </div>
+      <div class="location-grid">
+        <div class="location-info reveal">
+          <div class="info-row">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>العنوان</h4>
+              <p>طريق الإمام سعود بن عبدالعزيز بن محمد الفرعي، حي المحمدية، الرياض 12363، المملكة العربية السعودية</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <h4>أوقات العمل</h4>
+              <p>نستقبلكم طوال أيام الأسبوع — للتأكد من أوقات الدوام بالتفصيل، تواصلي معنا عبر واتساب.</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <h4>تواصلي معنا</h4>
+              <p>الاتصال الموحد: <a href="tel:920012415" dir="ltr">920012415</a></p>
+              <p>البريد: <a href="mailto:Meras@merasmed.com">Meras@merasmed.com</a></p>
+            </div>
+          </div>
+          <div class="location-actions">
+            <a href="https://maps.app.goo.gl/xddKRf8abCGvCoSQ6" target="_blank" rel="noopener" class="btn btn-gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+              اتجاهات الخريطة
+            </a>
+            <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="btn btn-white-outline">احجزي عبر واتساب</a>
+          </div>
+        </div>
+        <div class="location-map reveal">
+          <img src="https://images.pexels.com/photos/6899542/pexels-photo-6899542.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="أجواء عيادات مراس فرع المحمدية" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">مراس <span>| فرع المحمدية</span></div>
+        <div class="footer-links">
+          <a href="#services">خدماتنا</a>
+          <a href="#location">موقعنا</a>
+          <a href="tel:920012415">920012415</a>
+          <a href="mailto:Meras@merasmed.com">Meras@merasmed.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة © <span id="year"></span> عيادات مراس – فرع المحمدية بالرياض</p>
+        <p><a href="mailto:Meras@merasmed.com">Meras@merasmed.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Floating WhatsApp ===== -->
+  <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="float-whatsapp" aria-label="احجزي موعدك عبر واتساب">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  </a>
+
+  <script>
+    // Sticky header shadow
+    const header = document.getElementById('siteHeader');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 10);
+    }, { passive: true });
+
+    // Reveal on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Animated counters
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = parseInt(el.dataset.count, 10);
+        const span = el.querySelector('span');
+        const duration = 1600;
+        const start = performance.now();
+        const step = (now) => {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          span.textContent = Math.round(eased * target);
+          if (progress < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+        countObserver.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('[data-count]').forEach((el) => countObserver.observe(el));
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
